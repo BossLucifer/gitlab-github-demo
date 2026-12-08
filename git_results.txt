@@ -1,0 +1,7 @@
+TC01 PASS: clone contains same commit
+TC02 PASS: competing edits cause merge conflict
+TC03 PASS: conflict resolved and merged
+TC04 PASS: both remotes share main commit b91851b2bb93
+TC05 PASS: local commit works while remote unavailable
+TC06 PASS: revert makes a new commit and removes offline.txt
+6/6 local Git scenarios passed.
