@@ -1,4 +1,3 @@
-
 stages:
   - test
   - package
@@ -12,8 +11,8 @@ test:
 package:
   stage: package
   script:
-	- New-Item -ItemType Directory -Force -Path dist
-        - python -m zipfile -c dist/calculator.zip calculator.py
+    - 'New-Item -ItemType Directory -Force -Path "dist" | Out-Null'
+    - python -m zipfile -c dist/calculator.zip calculator.py
   artifacts:
     paths:
       - dist/calculator.zip
