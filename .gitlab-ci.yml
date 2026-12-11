@@ -1,19 +1,18 @@
-image: python:3.12-slim
-stages: [test, package]
-workflow:
-  rules:
-    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
-    - if: '$CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS'
-      when: never
-    - if: '$CI_COMMIT_BRANCH'
+
+stages:
+  - test
+  - package
+
 test:
   stage: test
   script:
+    - python --version
     - python -m unittest discover -s tests -v
+
 package:
   stage: package
   script:
-    - mkdir -p dist
+    - New-Item -ItemType Directory -Force -Path dist | Out-Null
     - python -m zipfile -c dist/calculator.zip calculator.py
   artifacts:
     paths:
