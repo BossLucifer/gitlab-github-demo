@@ -41,3 +41,5 @@ Tạo nhánh feature/fail-ci từ main, sửa `add` thành `return a - b`, commi
 ## Kết quả thực tế và giới hạn
 Đã chạy các test Python và bài lab Git cục bộ. Chưa có lần chạy GitHub Actions/GitLab CI trên tài khoản người dùng. Khi thực hành, chụp màn hình repository, PR/MR, pipeline fail/pass và artifact, ghi ngày, commit SHA, runner, số test. Không đưa token hoặc dữ liệu cá nhân vào ảnh.
 GitHub Actions CI/CD demonstration.
+
+Feature branch demonstration for GitLab and GitHub.
